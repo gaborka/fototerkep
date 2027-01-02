@@ -2,6 +2,12 @@
 
 A legfrissebb változat van felül. Letöltés: [Fototerkep.exe](../../releases/latest/download/Fototerkep.exe)
 
+## Mi új a 2.5.1-ben
+
+**Javítás:** ha a nagy nézetben a „Rosszul járt a gép órája?” ablakot Esc-kel zárod be, a nagy nézet nyitva marad. Eddig az is bezárult.
+
+A 2.5.0 újdonsága, hogy egy kép helye megnyitható a Google Térképen és az Utcaképben: a térképen jobb gombbal, a nagy nézetben a nyilas gombostű gombbal.
+
 ## Mi új a 2.5.0-ban
 
 **Egy kép helye két kattintással megnyílik a Google Térképen vagy az Utcaképben**, a megszokott böngésződben:
