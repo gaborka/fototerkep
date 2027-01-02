@@ -2,6 +2,15 @@
 
 A legfrissebb változat van felül. Letöltés: [Fototerkep.exe](../../releases/latest/download/Fototerkep.exe)
 
+## Mi új a 2.5.0-ban
+
+**Egy kép helye két kattintással megnyílik a Google Térképen vagy az Utcaképben**, a megszokott böngésződben:
+- **Nagy nézetben:** az új, nyilas gombostű gomb felül, vagy az adatlapon a **Megnyitás térképen**.
+- **A térképen:** jobb gomb egy képre vagy bármelyik pontra. Billentyűzettel a menü billentyű vagy a Shift+F10.
+- **A koordináta másolható is**, így üzenetbe, naptárba vagy útvonaltervezőbe illesztheted.
+
+**Nem kell hozzá fiók, kulcs vagy beállítás.** A Google csak akkor kap meg bármit, ha te kattintasz rá, és akkor is csak azt az egy helyet, a képet nem. Bemutató módban a menü nem érhető el.
+
 ## Mi új a 2.4.0-ban
 
 **Kézzel is megadhatod, hol készült egy kép.** Így az üzenetben kapott, szkennelt és régi képek is felkerülnek a térképre:
